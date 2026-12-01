@@ -1,0 +1,37 @@
+[
+  {
+    "id": 0,
+    "title": "Greece — Delphi",
+    "enabled": true,
+    "palette": [
+      "FFD6AA76",
+      "FFA66D4B",
+      "FF66536A",
+      "FF171419"
+    ]
+  },
+  {
+    "id": 1,
+    "title": "Persia — Safavid Isfahan",
+    "enabled": true,
+    "palette": [
+      "FF2A7779",
+      "FFC19A6B",
+      "FF9C634A",
+      "FF161A1D"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Classical Germany — Augsburg, 1777",
+    "enabled": true,
+    "palette": [
+      "FF253650",
+      "FFC4A46C",
+      "FF827683",
+      "FF11151C"
+    ],
+    "pattern": "scroll",
+    "gateway": "round"
+  }
+]

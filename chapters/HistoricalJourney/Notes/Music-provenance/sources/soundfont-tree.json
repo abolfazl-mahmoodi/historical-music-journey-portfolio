@@ -1,0 +1,418 @@
+{
+  "sha": "684543d5e5efaef08d02be50dcda8d552478fa60",
+  "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/trees/684543d5e5efaef08d02be50dcda8d552478fa60",
+  "tree": [
+    {
+      "path": "GeneralUser-GS.sf2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "298b552d2e9d1307e03e5c5c99d2c046aaed9ec3",
+      "size": 32319396,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/298b552d2e9d1307e03e5c5c99d2c046aaed9ec3"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "342a69063e8ff55b5e2f01f79f43b1792718dc12",
+      "size": 1049,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/342a69063e8ff55b5e2f01f79f43b1792718dc12"
+    },
+    {
+      "path": "demo MIDIs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6b9f0b1f01691a0d6ddb7cc1949699da9673c5d7",
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/trees/6b9f0b1f01691a0d6ddb7cc1949699da9673c5d7"
+    },
+    {
+      "path": "demo MIDIs/Bond.mid",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56e4027d24ebb29179ad9c0ae430381878da3e5f",
+      "size": 46784,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/56e4027d24ebb29179ad9c0ae430381878da3e5f"
+    },
+    {
+      "path": "demo MIDIs/Breakout.mid",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2571f63d5c4ba03a73f2045d25f8f8b9f05a807e",
+      "size": 49382,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/2571f63d5c4ba03a73f2045d25f8f8b9f05a807e"
+    },
+    {
+      "path": "demo MIDIs/Dance.mid",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e416626d91a10cc9a6cd457a5bf78944570cdf3",
+      "size": 28307,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/4e416626d91a10cc9a6cd457a5bf78944570cdf3"
+    },
+    {
+      "path": "demo MIDIs/Earth Day - by Richard Audd (fixed).mid",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81f9654f7b40de8ac9cdfe8aa76b11ef30046e30",
+      "size": 33855,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/81f9654f7b40de8ac9cdfe8aa76b11ef30046e30"
+    },
+    {
+      "path": "demo MIDIs/J-cycle.mid",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1848e56b85c4276f6dcc214d3e86d55273572e64",
+      "size": 42982,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/1848e56b85c4276f6dcc214d3e86d55273572e64"
+    },
+    {
+      "path": "demo MIDIs/Jump!.mid",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "060d8b1df041134abef72036713cf96ad3e03afb",
+      "size": 37880,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/060d8b1df041134abef72036713cf96ad3e03afb"
+    },
+    {
+      "path": "demo MIDIs/Santa Claus is Comin' to Town.mid",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ecde17cbaa190dadd9a9c63454f4f774f7e572d6",
+      "size": 70090,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/ecde17cbaa190dadd9a9c63454f4f774f7e572d6"
+    },
+    {
+      "path": "demo MIDIs/The HYBRID Collage (v2.0) - by S. Christian Collins.mid",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e789b4d4a3b8de31532a5fdf92f13b467d734610",
+      "size": 67115,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/e789b4d4a3b8de31532a5fdf92f13b467d734610"
+    },
+    {
+      "path": "demo MIDIs/Umi no Mieru Machi.mid",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7eeb9cf6dea2cf401ba242fa2099061de59248a1",
+      "size": 49698,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/7eeb9cf6dea2cf401ba242fa2099061de59248a1"
+    },
+    {
+      "path": "demo MIDIs/audio",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "602171c2ef06649c9ccf020e079035062d4d43ad",
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/trees/602171c2ef06649c9ccf020e079035062d4d43ad"
+    },
+    {
+      "path": "demo MIDIs/audio/Bond.ogg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8dbe18c44a0791136c4461be66b83fcf905bcad6",
+      "size": 2454640,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/8dbe18c44a0791136c4461be66b83fcf905bcad6"
+    },
+    {
+      "path": "demo MIDIs/audio/Breakout.ogg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2db8fa3b2b7c0c16370e759041c7f92641336aae",
+      "size": 5553803,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/2db8fa3b2b7c0c16370e759041c7f92641336aae"
+    },
+    {
+      "path": "demo MIDIs/audio/Dance.ogg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "208108b079698821c1ddc31eaa736447f73255c6",
+      "size": 2235165,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/208108b079698821c1ddc31eaa736447f73255c6"
+    },
+    {
+      "path": "demo MIDIs/audio/Earth Day - by Richard Audd (fixed).ogg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08e8067a5c70c503572093d52624ef02a5cd1240",
+      "size": 3040834,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/08e8067a5c70c503572093d52624ef02a5cd1240"
+    },
+    {
+      "path": "demo MIDIs/audio/J-cycle.ogg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df20771fc8a888d7d09b2a8a7f13434645c1ead6",
+      "size": 2444599,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/df20771fc8a888d7d09b2a8a7f13434645c1ead6"
+    },
+    {
+      "path": "demo MIDIs/audio/Jump!.ogg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "127b75fbb08fc6812920a5de893c9e21acabb076",
+      "size": 3808512,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/127b75fbb08fc6812920a5de893c9e21acabb076"
+    },
+    {
+      "path": "demo MIDIs/audio/Santa Claus is Comin' to Town.ogg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ec96086ab90582bf649ebfcd23a4803b1e6bb70",
+      "size": 4284987,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/8ec96086ab90582bf649ebfcd23a4803b1e6bb70"
+    },
+    {
+      "path": "demo MIDIs/audio/The HYBRID Collage (v2.0) - by S. Christian Collins.ogg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a58144ff23f47293cec54267e944f350748de6ab",
+      "size": 3450282,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/a58144ff23f47293cec54267e944f350748de6ab"
+    },
+    {
+      "path": "demo MIDIs/audio/Umi no Mieru Machi.ogg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3730b6dff6661c5a6532ea81c2653bcf39aff32",
+      "size": 4111771,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/e3730b6dff6661c5a6532ea81c2653bcf39aff32"
+    },
+    {
+      "path": "documentation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9e4a7fba1b7cb8b615e4c52287810e8230c887f2",
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/trees/9e4a7fba1b7cb8b615e4c52287810e8230c887f2"
+    },
+    {
+      "path": "documentation/CHANGELOG.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "328057925085e82204d9d5cfcc06e8d533b996b0",
+      "size": 52895,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/328057925085e82204d9d5cfcc06e8d533b996b0"
+    },
+    {
+      "path": "documentation/CHANGELOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a56a0ae0b32709b7e1627d567b2116e0950a955b",
+      "size": 15928,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/a56a0ae0b32709b7e1627d567b2116e0950a955b"
+    },
+    {
+      "path": "documentation/LICENSE.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8fc9c58d7574f2b0ce6cea86ff49192540bcc33",
+      "size": 2317,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/f8fc9c58d7574f2b0ce6cea86ff49192540bcc33"
+    },
+    {
+      "path": "documentation/README.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aafc43eb2a6acfbb2f117af07eb0cb25b8c97b45",
+      "size": 137549,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/aafc43eb2a6acfbb2f117af07eb0cb25b8c97b45"
+    },
+    {
+      "path": "documentation/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96ecff6441d52b3fb6d3c6498c34fa4477957ec7",
+      "size": 67719,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/96ecff6441d52b3fb6d3c6498c34fa4477957ec7"
+    },
+    {
+      "path": "documentation/README.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c94d7820cfef42b184066f9ed25003764e180876",
+      "size": 3005295,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/c94d7820cfef42b184066f9ed25003764e180876"
+    },
+    {
+      "path": "documentation/percussion map.ods",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f94626e490887f41833e08e545d176d6c4a2888f",
+      "size": 45630,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/f94626e490887f41833e08e545d176d6c4a2888f"
+    },
+    {
+      "path": "documentation/percussion map.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65e13e7902be7860b49ee10842298dde7da5f77d",
+      "size": 32137,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/65e13e7902be7860b49ee10842298dde7da5f77d"
+    },
+    {
+      "path": "support",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bbd3971e0755356d2f61d5d7639f6effaadf804c",
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/trees/bbd3971e0755356d2f61d5d7639f6effaadf804c"
+    },
+    {
+      "path": "support/FluidSynth",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9c846ceeea5d222b9f43068d22849915a28b83c3",
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/trees/9c846ceeea5d222b9f43068d22849915a28b83c3"
+    },
+    {
+      "path": "support/FluidSynth/Linux",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c9b30c8ea12769a643d3dbc2612eb6adc4048965",
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/trees/c9b30c8ea12769a643d3dbc2612eb6adc4048965"
+    },
+    {
+      "path": "support/FluidSynth/Linux/FluidSynth.desktop",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "223d377314cb0f5d20f1e7d490b166b937fd3c2a",
+      "size": 274,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/223d377314cb0f5d20f1e7d490b166b937fd3c2a"
+    },
+    {
+      "path": "support/FluidSynth/macOS",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2c05ccf416f0a15a317d0a39dc622ebbc27e5851",
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/trees/2c05ccf416f0a15a317d0a39dc622ebbc27e5851"
+    },
+    {
+      "path": "support/FluidSynth/macOS/FluidSynth.app",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "706135350877990287bceacbaacf8ab7c2bd2401",
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/trees/706135350877990287bceacbaacf8ab7c2bd2401"
+    },
+    {
+      "path": "support/FluidSynth/macOS/FluidSynth.app/Contents",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "04004934be8d493eb83d95bbfd639c19f42c2fc7",
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/trees/04004934be8d493eb83d95bbfd639c19f42c2fc7"
+    },
+    {
+      "path": "support/FluidSynth/macOS/FluidSynth.app/Contents/Info.plist",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6a861ec69740872fef54f2498636f67b3e423af",
+      "size": 2947,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/b6a861ec69740872fef54f2498636f67b3e423af"
+    },
+    {
+      "path": "support/FluidSynth/macOS/FluidSynth.app/Contents/MacOS",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5417b5f18eb271fa368f415c190cb48dc9dcd02d",
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/trees/5417b5f18eb271fa368f415c190cb48dc9dcd02d"
+    },
+    {
+      "path": "support/FluidSynth/macOS/FluidSynth.app/Contents/MacOS/droplet",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc56ca39d4c60cc295ab06b49dd4f778c1bc2272",
+      "size": 115576,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/dc56ca39d4c60cc295ab06b49dd4f778c1bc2272"
+    },
+    {
+      "path": "support/FluidSynth/macOS/FluidSynth.app/Contents/PkgInfo",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b999e99a91a27824d3070125b245875134d4ddd3",
+      "size": 8,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/b999e99a91a27824d3070125b245875134d4ddd3"
+    },
+    {
+      "path": "support/FluidSynth/macOS/FluidSynth.app/Contents/Resources",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "27747e6e837f8b81f9402b70149e67516e641b77",
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/trees/27747e6e837f8b81f9402b70149e67516e641b77"
+    },
+    {
+      "path": "support/FluidSynth/macOS/FluidSynth.app/Contents/Resources/Scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8f2f579bc1ac7a2da2744bcd7e4304b0d34ee2cb",
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/trees/8f2f579bc1ac7a2da2744bcd7e4304b0d34ee2cb"
+    },
+    {
+      "path": "support/FluidSynth/macOS/FluidSynth.app/Contents/Resources/Scripts/main.scpt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a40e537a08875fc958fe49152c116e2581eee3f4",
+      "size": 1290,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/a40e537a08875fc958fe49152c116e2581eee3f4"
+    },
+    {
+      "path": "support/FluidSynth/macOS/FluidSynth.app/Contents/Resources/description.rtfd",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9cd8bb54a16c7a212f21d4a37c0ac8f2743a28c8",
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/trees/9cd8bb54a16c7a212f21d4a37c0ac8f2743a28c8"
+    },
+    {
+      "path": "support/FluidSynth/macOS/FluidSynth.app/Contents/Resources/description.rtfd/TXT.rtf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fe9fa738c547099f1b8e00b96d6d4ca4f9bcacc",
+      "size": 144,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/5fe9fa738c547099f1b8e00b96d6d4ca4f9bcacc"
+    },
+    {
+      "path": "support/FluidSynth/macOS/FluidSynth.app/Contents/Resources/droplet.icns",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4783f3f9743f2979f48775bd08069a2082c13cbd",
+      "size": 74052,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/4783f3f9743f2979f48775bd08069a2082c13cbd"
+    },
+    {
+      "path": "support/FluidSynth/macOS/FluidSynth.app/Contents/Resources/droplet.rsrc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2ba4aff35ec36cc0c4158517113905474277c8a",
+      "size": 362,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/b2ba4aff35ec36cc0c4158517113905474277c8a"
+    },
+    {
+      "path": "support/GeneralUser GS.ins",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2c31a2eb5007e51a8408557404a1d70e90ea8c5",
+      "size": 18519,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/d2c31a2eb5007e51a8408557404a1d70e90ea8c5"
+    },
+    {
+      "path": "support/MIDI timing test.mid",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff3366a316889b53af498d3ec68188d410205535",
+      "size": 60871,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/ff3366a316889b53af498d3ec68188d410205535"
+    },
+    {
+      "path": "support/MIDI timing test.ogg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "de0d729ae6d6d57b0e297cc995c695e76a1959ec",
+      "size": 1564150,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/de0d729ae6d6d57b0e297cc995c695e76a1959ec"
+    },
+    {
+      "path": "support/Reset GS & SF2.mid",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4523a066670869733eaf0fa9530ab15d25b38076",
+      "size": 1241,
+      "url": "https://api.github.com/repos/mrbumpy409/GeneralUser-GS/git/blobs/4523a066670869733eaf0fa9530ab15d25b38076"
+    }
+  ],
+  "truncated": false
+}

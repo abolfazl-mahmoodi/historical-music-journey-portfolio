@@ -1,0 +1,50 @@
+{
+  "workshop": {
+    "width": 510,
+    "base": 0.959,
+    "shift": 117,
+    "zone": [
+      0.508,
+      0.345,
+      0.142,
+      0.354
+    ]
+  },
+  "sanctuary": {
+    "width": 590,
+    "base": 0.992,
+    "shift": 112,
+    "zone": [
+      0.416,
+      0.217,
+      0.126,
+      0.43
+    ]
+  },
+  "legacy": {
+    "width": 900,
+    "base": 0.973,
+    "shift": 110,
+    "zone": [
+      0.535,
+      0.064,
+      0.145,
+      0.346
+    ]
+  },
+  "persia": {
+    "base": 0.999,
+    "paintingWidth": 0.382,
+    "paintingX": 0.309,
+    "paintingY": 0.245,
+    "paintingAbove": false,
+    "zone": [
+      0.403,
+      0.389,
+      0.147,
+      0.264
+    ],
+    "width": 1010,
+    "shift": 215
+  }
+}

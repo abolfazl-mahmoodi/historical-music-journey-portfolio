@@ -1,0 +1,127 @@
+[
+  {
+    "id": "setar",
+    "name": "Setar",
+    "progress": 0.2,
+    "artwork": "persia/workshop.png",
+    "focusX": 0.6,
+    "zone": [
+      0.502,
+      0.487,
+      0.085,
+      0.34
+    ],
+    "range": 175,
+    "fact": "The setar originally had three strings; a fourth string was added to the modern instrument.",
+    "fa": "سه‌تار در گذشته سه سیم داشت؛ سیم چهارم بعدها افزوده شد.",
+    "sourceUrl": "https://asia-archive.si.edu/podcast/master-of-persian-music-hossein-alizadeh-tar-and-setar/",
+    "resonance": {
+      "anchor": [
+        0.538,
+        0.659
+      ],
+      "strokes": [
+        [
+          0.523,
+          0.751,
+          0.541,
+          0.648,
+          0.563,
+          0.551
+        ],
+        [
+          0.526,
+          0.752,
+          0.544,
+          0.649,
+          0.566,
+          0.552
+        ]
+      ],
+      "ink": "FF123B39",
+      "glint": "FFF0CB81"
+    }
+  },
+  {
+    "id": "musical-gathering",
+    "name": "Music in use",
+    "progress": 0.5,
+    "artwork": "persia/gathering-v2.png",
+    "focusX": 0.5,
+    "zone": [
+      0.454,
+      0.472,
+      0.125,
+      0.144
+    ],
+    "range": 180,
+    "fact": "Paintings show long-necked lutes played for seated listeners in garden settings.",
+    "fa": "نگاره‌ها اجرای سازهای دسته‌بلند برای شنوندگان را نشان می‌دهند.",
+    "sourceUrl": "https://asia-archive.si.edu/object/S1986.304/",
+    "resonance": {
+      "anchor": [
+        0.502,
+        0.528
+      ],
+      "strokes": [
+        [
+          0.476,
+          0.549,
+          0.532,
+          0.51,
+          0.564,
+          0.48
+        ],
+        [
+          0.484,
+          0.554,
+          0.533,
+          0.52
+        ]
+      ],
+      "ink": "FF123B39",
+      "glint": "FFF0CB81"
+    }
+  },
+  {
+    "id": "musical-images",
+    "name": "Surviving painting",
+    "progress": 0.85,
+    "artwork": "persia/painting-detail.png",
+    "focusX": 0.5,
+    "zone": [
+      0.403,
+      0.389,
+      0.147,
+      0.264
+    ],
+    "range": 175,
+    "fact": "This surviving detail dates to around 1600, probably Bukhara; it preserves a visual record of music-making.",
+    "fa": "این نگاره از حدود ۱۶۰۰ میلادی، احتمالاً بخارا، تصویری از اجرای موسیقی است.",
+    "sourceUrl": "https://asia-archive.si.edu/object/S1986.304/",
+    "resonance": {
+      "anchor": [
+        0.465,
+        0.532
+      ],
+      "strokes": [
+        [
+          0.424,
+          0.585,
+          0.468,
+          0.533,
+          0.514,
+          0.476
+        ],
+        [
+          0.428,
+          0.589,
+          0.472,
+          0.538
+        ]
+      ],
+      "ink": "FF123B39",
+      "glint": "FFF0CB81"
+    }
+  }
+]

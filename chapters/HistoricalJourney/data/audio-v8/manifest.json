@@ -1,0 +1,25 @@
+{
+  "status": "Full selected public-domain MIDI; original patch pairing audition accepted, integrated mix awaiting review",
+  "loopFrames": 3254400,
+  "loopSeconds": 67.8,
+  "files": {
+    "first-delphic-hymn.wav": {
+      "frames": 3254400,
+      "sha256": "7ce4bf815e7f8f5ad4b18672cd9787ad3be13c05e0f91f6cdfa2f2bf550a5ecb",
+      "wrapStep": 0.0003662109375,
+      "peak": 0.87994384765625
+    },
+    "workshop-plucks.wav": {
+      "frames": 3254400,
+      "sha256": "89b67fce9bfb7838e1db1b0bff17dcc39946abdfaca737e9d8cf9a0921effce0",
+      "wrapStep": 0.00021820068359375,
+      "peak": 0.5719635009765626
+    },
+    "air.wav": {
+      "frames": 3254400,
+      "sha256": "d56369f838fa79e7e28bae878815e3c8d11ece5413203f9cc45ddc081b7cf31d",
+      "wrapStep": 0.0001477150337448926,
+      "peak": 0.12
+    }
+  }
+}

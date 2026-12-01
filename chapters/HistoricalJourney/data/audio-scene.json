@@ -1,0 +1,38 @@
+{
+  "status": "Issue 4 exact First Delphic Hymn MIDI, original nylon/harp patch pairing; integrated review pending",
+  "sampleRate": 48000,
+  "masterGain": 0.85,
+  "gainSmoothingSeconds": 0.28,
+  "panSmoothingSeconds": 0.18,
+  "inspectionDuck": 0.48,
+  "duckAttackSeconds": 0.25,
+  "duckReleaseSeconds": 0.55,
+  "ambienceFile": "audio-v8/air.wav",
+  "ambienceGain": 0.02,
+  "sources": [
+    {
+      "id": "workshop",
+      "label": "Kithara artisan / workbench",
+      "section": 0,
+      "localX": 0.385,
+      "localY": 0.63,
+      "file": "audio-v8/workshop-plucks.wav",
+      "near": 90,
+      "radius": 1000,
+      "gain": 0.36,
+      "panDistance": 720
+    },
+    {
+      "id": "sanctuary-strings",
+      "label": "Visible sanctuary kithara player",
+      "section": 1,
+      "localX": 0.295,
+      "localY": 0.68,
+      "file": "audio-v8/first-delphic-hymn.wav",
+      "near": 170,
+      "radius": 1800,
+      "gain": 0.8,
+      "panDistance": 1050
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "author": "Kenney",
+  "pack": "Impact Sounds 1.0 (2019)",
+  "license": "CC0 1.0",
+  "sourcePage": "https://kenney.nl/assets/impact-sounds",
+  "download": "https://www.kenney.nl/media/pages/assets/impact-sounds/87b4ddecda-1677589768/kenney_impact-sounds.zip",
+  "processing": "Mono 48k PCM; DC removal, 90Hz highpass/2.5kHz lowpass, gentle short edge fades; no reverb. Controlled quiet runtime gain/pitch variation.",
+  "files": [
+    {
+      "source": "footstep_concrete_000.ogg",
+      "sourceSha256": "d7267e183067757c92c169de2a379abea592cfca6b39bb2e8feea15221ad79fe",
+      "asset": "soft-stone-0.wav",
+      "assetSha256": "bd1f2088f008837f5511bc8020962c59ace891de1cd8d61dbdf67d251d6ec2e2",
+      "seconds": 0.050791666666666666,
+      "peak": 0.7,
+      "rms": 0.10904002064877148
+    },
+    {
+      "source": "footstep_concrete_001.ogg",
+      "sourceSha256": "507a75eb19b897087855a3be3cf11a12d7fa37d143ad535eeebe0b8031c7325d",
+      "asset": "soft-stone-1.wav",
+      "assetSha256": "69054782873c5b5cf9a3eabde85c9b0754e1c57845767d24dce5de3f643b1eff",
+      "seconds": 0.07391666666666667,
+      "peak": 0.7,
+      "rms": 0.0819890712877048
+    },
+    {
+      "source": "footstep_concrete_002.ogg",
+      "sourceSha256": "b21fa546d74941196b25da8a20b7010abd8c05c4fcf93545d1f344e66a664e13",
+      "asset": "soft-stone-2.wav",
+      "assetSha256": "2367d16a7ad51ed770cc0058d650952d1d51746ac6554b51dd7c183821a5fe31",
+      "seconds": 0.073875,
+      "peak": 0.7,
+      "rms": 0.07313973452811166
+    },
+    {
+      "source": "footstep_concrete_003.ogg",
+      "sourceSha256": "8b513c2f0316324060b9174b8f28df6c2147418c506e6a53b77f18e149a5547b",
+      "asset": "soft-stone-3.wav",
+      "assetSha256": "a57e92457d39a3c85a78cf62d17159d41c3464c6611c823d973c5ef3ac3e7681",
+      "seconds": 0.051166666666666666,
+      "peak": 0.7,
+      "rms": 0.1031362042908749
+    }
+  ]
+}

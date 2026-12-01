@@ -1,0 +1,146 @@
+{
+  "kithara": {
+    "phase": "Make",
+    "prompt": "Explore the kithara",
+    "reason": "Try the strings",
+    "instrument": "kithara",
+    "parts": [
+      "Strings",
+      "Soundbox",
+      "Plectrum"
+    ],
+    "facts": [
+      "A plucked string vibrates. Press 1 or click the strings to hear a short example.",
+      "The large wooden soundbox helped project the sound of the strings.",
+      "Players struck the strings with a plectrum held in the right hand."
+    ],
+    "source": "The Met · The Kithara in Ancient Greece",
+    "crop": [
+      0.506,
+      0.316,
+      0.15,
+      0.39
+    ]
+  },
+  "apollo-temple": {
+    "phase": "Hear",
+    "prompt": "Hear the performers",
+    "reason": "Change where you listen",
+    "context": "The Delphic hymns were composed for a ritual procession to Apollo at Delphi.",
+    "credit": "First Delphic Hymn · modern plucked arrangement",
+    "source": "Archaeological Museum of Delphi",
+    "performer": [
+      0.295,
+      0.68
+    ]
+  },
+  "musical-statue": {
+    "phase": "Remember",
+    "prompt": "Discover the sculpture",
+    "reason": "See what survived",
+    "evidence": "Ancient depictions show how the strings stretch from a crossbar and how a player might hold a lyre.",
+    "limit": "A carved pose cannot tell us the exact tuning or sound.",
+    "credit": "Stage illustration after a lyre-player sculpture",
+    "source": "The Met · The Kithara in Ancient Greece",
+    "crop": [
+      0.415,
+      0.027,
+      0.279,
+      0.484
+    ]
+  },
+  "setar": {
+    "phase": "Make",
+    "prompt": "Explore the setar",
+    "reason": "Try the strings",
+    "instrument": "setar",
+    "parts": [
+      "Strings",
+      "Small body",
+      "Fingernail"
+    ],
+    "facts": [
+      "The earlier setar had three strings. Press 1 or click the strings to hear an illustrative pluck.",
+      "The setar has a small resonating body and a long, fretted neck.",
+      "In the setar tradition the player plucks with the index fingernail."
+    ],
+    "source": "Encyclopaedia Iranica · Persian music",
+    "crop": [
+      0.497,
+      0.48,
+      0.092,
+      0.35
+    ],
+    "faPhase": "ساخت"
+  },
+  "musical-gathering": {
+    "phase": "Hear",
+    "prompt": "Hear the setar",
+    "reason": "Change where you listen",
+    "context": "Persianate paintings depict long-necked lutes played for listeners in a garden setting.",
+    "credit": "Leyth · Segah-Setar · modern recording · CC BY-SA 3.0",
+    "source": "Smithsonian National Museum of Asian Art",
+    "performer": [
+      0.5,
+      0.52
+    ],
+    "faPhase": "شنیدن"
+  },
+  "musical-images": {
+    "phase": "Remember",
+    "prompt": "Discover the painting",
+    "reason": "See what survived",
+    "evidence": "The painting shows where a player holds a long-necked lute and reaches to pluck it.",
+    "limit": "The image alone cannot identify it as a setar or tell us its tuning.",
+    "credit": "Seated princess · c.1600 · probably Bukhara · S1986.304",
+    "source": "Smithsonian National Museum of Asian Art",
+    "crop": [
+      0.365,
+      0.33,
+      0.225,
+      0.346
+    ],
+    "faPhase": "یادگار"
+  },
+  "stein-workshop": {
+    "phase": "Make",
+    "prompt": "Explore the fortepiano",
+    "reason": "Play a key and watch the hammer",
+    "instrument": "fortepiano",
+    "crop": [
+      0.387,
+      0.432,
+      0.444,
+      0.338
+    ],
+    "source": "Greifenberger Institut · Stein's action"
+  },
+  "augsburg-salon": {
+    "phase": "Hear",
+    "prompt": "Hear the fortepiano",
+    "reason": "Change where you listen",
+    "context": "A responsive hammer action gave Classical players expressive control over soft and strong notes. This salon is imagined.",
+    "credit": "Hocus Pocus (1790) · Rochelle / Babb · Walter model · CC BY-SA 4.0",
+    "source": "The Met · Viennese Instruments · Later musical illustration",
+    "performer": [
+      0.29,
+      0.69
+    ]
+  },
+  "stein-surviving": {
+    "phase": "Remember",
+    "prompt": "Discover the 1775 piano",
+    "reason": "Compare the keyboard and action",
+    "evidence": "The 1775 Stein preserves evidence of its wooden soundboard, strings and key-mounted hammers.",
+    "limit": "Players, tuning and room acoustics shaped sounds the object alone cannot recover.",
+    "credit": "Illustration informed by the 1775 Stein · Berlin museum 5013",
+    "source": "Berlin Musical Instrument Museum",
+    "crop": [
+      0.125,
+      0.245,
+      0.625,
+      0.405
+    ],
+    "extra": "Cristofori invented the piano in Italy. Stein developed the action. Mozart visited Stein in Augsburg in 1777."
+  }
+}

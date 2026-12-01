@@ -1,0 +1,17 @@
+{
+  "workshop": {
+    "sourceSha256": "f5f6765096f1017302dbbf4427dd6f9115b81f3e15361f753916550008a24278",
+    "runtimeSha256": "b4882966650c59bbdfae2c1ffd7ecbb18dac4ebe6efe4ae5fdedfe3c36c6fa1f",
+    "extraction": "real source alpha, low-alpha generated haze removed; uniform fit to baseline y837/900; no reference photos embedded"
+  },
+  "gathering": {
+    "sourceSha256": "383c0e2cb962a8029fafa9c250117c37f43d36a20bc72bc3de12253a5bcb16f1",
+    "runtimeSha256": "d021c193e6aa3300c2f068d362c5a727177e45b4b6158d9d9a744f6db24dcde2",
+    "extraction": "real source alpha, low-alpha generated haze removed; uniform fit to baseline y837/900; no reference photos embedded"
+  },
+  "legacy": {
+    "sourceSha256": "c7997ab4c3c69e81d5f30713e5a52f3ae09d76c226a7c4f1c40052dbc77f5eec",
+    "runtimeSha256": "2f367970e5f4f7bb74899f805389aa6e4c53c56082329ed0979dcf139cee0866",
+    "extraction": "real source alpha, low-alpha generated haze removed; uniform fit to baseline y837/900; no reference photos embedded"
+  }
+}

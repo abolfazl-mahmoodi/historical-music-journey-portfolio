@@ -1,0 +1,33 @@
+TRAVELER'S LYRE — DELPHI / ISFAHAN / AUGSBURG
+
+Extract the entire ZIP and open HistoricalJourney/HistoricalJourney.pde
+in Processing 4.5.2, Java mode. Press Run. No extra libraries are required.
+
+The Space Between Notes opens the game. Advance with Enter/Space or click,
+type a name and confirm with Enter or the button. Leave the name blank to
+use Friend. Use S or the top-right button to skip to Delphi (Esc in name entry).
+
+Walk with A/D or the arrow keys. Press E or click a seal to explore.
+1 / 2 / 3 jump to the current chapter's three stops while no panel is open.
+Use the passage after the Greek sculpture, then the one after the Persian painting.
+A separate return portal sits at the start of each later chapter.
+
+When Augsburg's fortepiano panel is open, click a key or play:
+    A W S E D F T G Y H U J K
+1 selects Soft and 2 selects Strong. Use Esc or the panel close button.
+E plays D-sharp while the keyboard is open. Movement stays frozen.
+
+H shows controls. M mutes music and teaching sounds. +/- changes volume.
+F mutes footsteps. C opens the source credits. G returns to Delphi.
+I replays the opening while exploring. R still restarts the current chapter.
+
+The journey visits Delphi (kithara), Safavid Isfahan (setar) and Augsburg
+(fortepiano). The three discovery phases are Make, Hear and Remember.
+Continue to the far right of Augsburg and press E or click the final
+passage. Optional discoveries can be skipped. In the void, press E /
+Enter or click the Key to bring the echoes together. The closing menu
+accepts arrow keys and Enter or a mouse click.
+
+The Augsburg setting is 1777. Its salon soundtrack uses the approved
+1790 Dittersdorf piece and a modeled Walter fortepiano. The playing
+keyboard uses separate original educational synthesis.

@@ -1,0 +1,33 @@
+{
+  "title": "The Space Between Notes",
+  "traveler": "Leo",
+  "fallbackName": "Friend",
+  "greet": "Hello? I thought I was alone. I’m {traveler}. What’s your name?",
+  "namePrompt": "What should I call you?",
+  "acknowledge": "Hey, {name}. Nice to meet you! I was starting to think I was the only one here.\nPretty strange place, isn’t it? I don’t know where we are or how long we’ll be here.",
+  "invite": "Actually… I think I know how I got here. Well, sort of. Since we’re both here, want to hear a strange story?",
+  "tellMe": "Tell me!",
+  "story": "Alright. It all started after a concert with my band…",
+  "concertTitle": "After the set",
+  "concert": "I play guitar with my friends. After our set, someone asked if I wanted to know where instruments like mine came from. I said yes.",
+  "giftTitle": "The stranger’s gift",
+  "gift": "They handed me this antique string. ‘A Resonance Key. You’ll need a vision,’ they said, then disappeared into the crowd.",
+  "nightTitle": "Later that night",
+  "night": "I plucked my guitar beside the Key. The string answered. My room went dark. The next thing I saw was you.",
+  "hear": "Hear that? It sounds like a string, but I can’t see where it’s coming from. Can you?",
+  "vision": "You found it, {name}. The stranger said I’d need a vision. I can follow the sound. You can show me the way.",
+  "walk": "The sound’s coming from over there. Help me get closer?",
+  "explore": "It’s the Key. Can you take a closer look?",
+  "inspectTitle": "The Resonance Key",
+  "inspect": "The string answers your touch. Look for this seal to learn how instruments were made, hear them played, or see what survived.",
+  "ready": "The string’s opening a path. Let’s see where it takes us.",
+  "portal": {
+    "duration": 3,
+    "sourceColor": "FFB69363",
+    "targetColor": "FFC98955",
+    "accentColor": "FFE4BC85",
+    "pattern": "laurel",
+    "petals": 12,
+    "gateway": "round"
+  }
+}

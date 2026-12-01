@@ -1,0 +1,116 @@
+{
+  "model": {
+    "rollDegrees": 20,
+    "leanDegrees": 16,
+    "thickness": 18,
+    "bodyWidth": 100,
+    "headstockNeckBodyAxis": "x=0,z=0 before rigid projection"
+  },
+  "views": {
+    "side-right": {
+      "cameraYawDegrees": 82,
+      "bodyMount": [
+        120,
+        240
+      ],
+      "axis": [
+        [
+          79.26573335445204,
+          63.85834814810977
+        ],
+        [
+          95.97722736288198,
+          136.12158993350062
+        ],
+        [
+          120.0,
+          240.0
+        ],
+        [
+          135.04034460758695,
+          305.0369176068518
+        ]
+      ],
+      "heelButton": [
+        115.82464668730096,
+        182.41854193628646
+      ],
+      "tailButton": [
+        135.04034460758695,
+        305.0369176068518
+      ],
+      "crossProductArea": 1.8189894035458565e-12,
+      "geometry": "Same 3D body outline, 18-unit thickness, roll20/lean16. Single immutable projected assembly and one torso-local transform."
+    },
+    "back": {
+      "cameraYawDegrees": 0,
+      "bodyMount": [
+        120,
+        240
+      ],
+      "axis": [
+        [
+          186.6939279485054,
+          63.85834814810977
+        ],
+        [
+          159.33231648245192,
+          136.12158993350062
+        ],
+        [
+          120.0,
+          240.0
+        ],
+        [
+          95.37454968055185,
+          305.0369176068518
+        ]
+      ],
+      "heelButton": [
+        140.8632287428658,
+        182.41854193628646
+      ],
+      "tailButton": [
+        95.37454968055185,
+        305.0369176068518
+      ],
+      "crossProductArea": 0.0,
+      "geometry": "Same 3D body outline, 18-unit thickness, roll20/lean16. Single immutable projected assembly and one torso-local transform."
+    },
+    "three-quarter": {
+      "cameraYawDegrees": 45,
+      "bodyMount": [
+        120,
+        240
+      ],
+      "axis": [
+        [
+          131.44531665562639,
+          63.85834814810977
+        ],
+        [
+          126.74980213024119,
+          136.12158993350062
+        ],
+        [
+          120.0,
+          240.0
+        ],
+        [
+          115.77403692715333,
+          305.0369176068518
+        ]
+      ],
+      "heelButton": [
+        129.697761798842,
+        182.41854193628646
+      ],
+      "tailButton": [
+        115.77403692715333,
+        305.0369176068518
+      ],
+      "crossProductArea": 1.7053025658242404e-12,
+      "geometry": "Same 3D body outline, 18-unit thickness, roll20/lean16. Single immutable projected assembly and one torso-local transform."
+    }
+  }
+}
